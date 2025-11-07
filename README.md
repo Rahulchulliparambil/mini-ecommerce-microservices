@@ -68,3 +68,7 @@ Step-by-step - Minikube (local)
    Then hit http://localhost:8001/products and http://localhost:8002/orders
 
 Files included below. See each service README for specifics.
+=======
+# mini-ecommerce-microservices
+Scalable Services Assignment - Mini E-Commerce Application using FastAPI, Docker, and Kubernetes
+
