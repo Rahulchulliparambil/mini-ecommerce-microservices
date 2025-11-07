@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "Mini Ecom",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8001/products",
+          "host": [
+            "http://localhost:8001"
+          ],
+          "path": [
+            "products"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create order (buy 2 of product 1)",
+      "request": {
+        "method": "POST",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"product_id\": 1, \"quantity\": 2}"
+        },
+        "url": {
+          "raw": "http://localhost:8002/orders",
+          "host": [
+            "http://localhost:8002"
+          ],
+          "path": [
+            "orders"
+          ]
+        }
+      }
+    }
+  ]
+}
