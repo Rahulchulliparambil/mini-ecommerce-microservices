@@ -2,6 +2,12 @@
 Mini E-commerce Microservices Assignment
 =======================================
 
+## 🧾 Project Summary
+
+The **Mini E-Commerce Application** demonstrates a scalable microservices architecture developed as part of the *Scalable Services Assignment*.  
+It includes independent **Product** and **Order** services built with **FastAPI**, containerized with **Docker**, and orchestrated via **Kubernetes (Minikube)**.  
+This setup highlights service scalability, REST-based communication, and local deployment automation using Kubernetes manifests.
+
 This package contains two microservices (Product Service and Order Service) implemented with FastAPI,
 Dockerized, and ready to be deployed to Docker Compose or Kubernetes (Minikube).
 
