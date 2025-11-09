@@ -1,4 +1,9 @@
-
+# --------------------------------------------------------------
+# Developed by Group 12
+# Mini E-Commerce Application - Scalable Services Assignment
+# Authors: Rahul Krishnan C, Sutapa Sinha, Uzma Shakeel
+# Date: 2025-11-06
+# --------------------------------------------------------------
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import sqlite3

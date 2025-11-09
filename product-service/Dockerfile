@@ -1,4 +1,9 @@
-
+# --------------------------------------------------------------
+# Kubernetes manifest for Mini E-Commerce Application
+# Developed by Group 12 - BITS Pilani WILP
+# Authors: Rahul Krishnan C, Sutapa Sinha, Uzma Shakeel
+# Date: 2025-11-06
+# --------------------------------------------------------------
 FROM python:3.11-slim
 WORKDIR /app
 COPY app/requirements.txt ./
